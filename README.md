@@ -20,7 +20,7 @@ Data Processing & Analysis	Python (pandas, numpy, statsmodels, scikit-learn)
 Visualisation	Tableau Public, Seaborn, Matplotlib
 Statistical Techniques	Correlation, Linear Regression, Clustering (K-Means), Time Series Analysis
 Data Source	New Zealand Ministry of Education – School Rolls Data (2010–2024) 
-(Data Link: https://catalogue.data.govt.nz/dataset/school-rolls/resource/65c8f158-cea8-49d3-b46a-365d96b91995_
+(Data Link: https://catalogue.data.govt.nz/dataset/school-rolls/resource/65c8f158-cea8-49d3-b46a-365d96b91995_)
 
 📊 Key Findings
 Socio-economic status and ethnicity strongly influence Māori immersion participation.
@@ -33,10 +33,10 @@ European/Pākehā (%) → explains 56 % of variance in Immersion None ( R² = 0.
 Māori (%) → explains 22 % of variance ( R² = 0.223 ).
 
 🗺️ Dashboard Highlights
-📈 Time-series trends (2010–2024) of immersion participation by region
+🧩 Correlation matrix visualising relationships among key variables
 🧭 Regional heat maps showing immersion intensity
 🔍 Cluster analysis of schools by decile, ethnicity, and immersion level
-🧩 Correlation matrix visualising relationships among key variables
+📈 Time-series trends (2010–2024) of immersion participation by region
 
 🧭 Interpretation & Implications
 Participation in Māori language education remains uneven, shaped by demographic and socio-economic factors. Expanding access and awareness in high-decile and urban schools can promote more balanced national engagement with te reo Māori.
